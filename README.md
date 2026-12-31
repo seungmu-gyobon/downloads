@@ -6,9 +6,9 @@
 
 기관사로 일하는 아버지와 동료분들이 교대근무 일정을 한눈에 확인할 수 있도록 만든 앱입니다. 철도 현직자 100명 미만의 이용을 예상하며 광고나 유료 기능은 없습니다. 한국철도공사의 공식 앱이 아닙니다.
 
-> **승무온의 새 이름은 승무교본입니다. 기존 앱에서 바로 업데이트할 수 있습니다.** [설치 파일 받기](https://github.com/seungmu-gyobon/downloads/releases/latest/download/Seungmuon.apk) · [1.1.2 변경 내역](https://github.com/seungmu-gyobon/downloads/releases/tag/v1.1.2)
+> **승무온의 새 이름은 승무교본입니다. 기존 앱에서 바로 업데이트할 수 있습니다.** [설치 파일 받기](https://github.com/seungmu-gyobon/downloads/releases/latest/download/Seungmuon.apk) · [최신 변경 내역](https://github.com/seungmu-gyobon/downloads/releases/latest)
 >
-> 1.1.2에서는 앱과 위젯의 행로표에서 열차번호를 누르면 중간 구간도 바로 조회할 수 있습니다. 뒤로 가면 보던 위치로 돌아갑니다. 아래 화면은 이전 이름으로 만든 가상 자료 예시입니다.
+> 1.1.5에서는 앱과 위젯에서 월간 근무표를 미리 보는 동안 사진 저장을 준비합니다. 내 근무 달력 오른쪽 위에서 설정 왼쪽의 사진 버튼을 누르세요. 저장한 사진은 근무표가 바뀌어도 자동으로 갱신되지 않습니다. 아래 화면은 이전 이름으로 만든 가상 자료 예시입니다.
 
 ## 앱과 위젯
 
